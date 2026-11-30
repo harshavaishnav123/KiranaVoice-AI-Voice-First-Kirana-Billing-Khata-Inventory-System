@@ -86,7 +86,3 @@ Copy `.env.example` to `.env` if you want to enable external models:
 - `/frontend` — React + Vite + Tailwind CSS + `qrcode.react`
 - `docker-compose.yml` & `.env.example`
 - `KiranaVoice_AI_Pitch_Deck.pdf` — Product pitch deck covering the problem, users, dependencies, limitations, and launch plan
-# KiranaVoice-AI-Voice-First-Kirana-Billing-Khata-Inventory-System
-# harshavaishnav123-KiranaVoice-AI-Voice-First-Kirana-Billing-Khata-Inventory-System
-# KiranaVoice-AI-Voice-First-Kirana-Billing-Khata-Inventory-System
-# KiranaVoice-AI-Voice-First-Kirana-Billing-Khata-Inventory-System
